@@ -1,5 +1,5 @@
-# Pride Roots Canada Foundation — Modern website
-Open index.html in a browser, or upload this folder's contents to GitHub Pages. No build step or dependencies. Seven hash-based pages, responsive navigation, keyboard focus, and local assets. The contact form uses FormSubmit; French pages and interactive Pride Atlas are included. Membership inquiries link to contact, not an enrollment or payment system. Original imagery was extracted from Canva screenshots. Browser visual testing has not been performed.
+# Pride Roots Canada Foundation — Complete bilingual website
+Open index.html in a browser, or upload this folder's contents to GitHub Pages. No build step or dependencies. Seven hash-based pages, responsive navigation, keyboard focus, and local assets. The contact form uses FormSubmit; French pages and interactive Pride Atlas are included. Membership applications use a dedicated checkout and are submitted by email; no online payments are processed. Original imagery was extracted from Canva screenshots. Browser visual testing has not been performed.
 
 ## GitHub Pages
 Extract this archive into the repository root, including hidden .github and .nojekyll files. Commit to main. In Settings > Pages choose GitHub Actions as the source. Run the workflow from Actions if needed.
